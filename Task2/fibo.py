@@ -13,5 +13,8 @@ while t <= 98:
     a = b
     b = c
     print(b)
+
+
+    
         
 
